@@ -1,4 +1,12 @@
-## Hi there 👋
+# 👋 Hi, I’m Hildana – Data & Workflow Analyst
+
+I’m a data and workflow analyst with a background in financial operations, currently at Goldman Sachs. I love hunting bottlenecks, reducing manual work, and building MVP analytics tools that unlock time, money, and energy for teams.
+
+
+This portfolio highlights data projects I’ve been working on, with a focus on using SQL, analytics, and workflow design to uncover inefficiencies and unlock capacity.
+
+In December, I’m exploring **SaaS tool adoption**: why teams choose one tool over another, and how those choices impact speed, cost, and productivity. New projects in this area will be added as I complete them.
+
 
 <!--
 **HildanaW/HildanaW** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
