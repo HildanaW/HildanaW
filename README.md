@@ -1,4 +1,4 @@
-# 👋 Hi, I’m Hildana – Data & Workflow Analyst
+# 👋 Hi, I’m Hildana – Thanks for deciding to stop by!
 
 I’m a data and workflow analyst with a background in financial operations, currently at Goldman Sachs. I love hunting bottlenecks, reducing manual work, and building MVP analytics tools that unlock time, money, and energy for teams.
 
